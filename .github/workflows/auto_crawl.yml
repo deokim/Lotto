@@ -4,7 +4,7 @@ on:
   schedule:
     # 매주 토요일 밤 10시(KST)
     # 예시.  UTC 기준 토요일 13:00 = KST 토요일 22:00
-    - cron: '30 14 * * 6'
+    - cron: '17 14 * * 6'
 
   # GitHub Actions 화면에서 수동 실행 가능
   workflow_dispatch:
